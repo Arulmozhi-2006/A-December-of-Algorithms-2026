@@ -2,7 +2,7 @@
 import java.util.*;
 
 class Solution {
-   public int threeSum(int[] nums) {
+   public int cargoBalanceTriples(int[] nums) {
       Arrays.sort(nums);
       int count=0;
       for(int i=0;i<nums.length-2;i++) {
@@ -37,7 +37,7 @@ public class Main {
         }
 
         Solution obj = new Solution();
-        System.out.println(obj.threeSum(nums));
+        System.out.println(obj.cargoBalanceTriples(nums));
 
         sc.close();
     }
