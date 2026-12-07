@@ -1,7 +1,7 @@
 import java.util.*;
 
 class Solution {
-   public boolean isPalindrome(String s) {
+   public boolean validPalindrome(String s) {
       s=s.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
       String str=new StringBuilder(s).reverse().toString();
       return str.equals(s);
@@ -17,7 +17,7 @@ class Main {
 
         Solution obj = new Solution();
 
-        System.out.println(obj.isPalindrome(password));
+        System.out.println(obj.validPalindrome(password));
 
         sc.close();
     }
