@@ -2,7 +2,7 @@ import java.util.*;
 
 class Main {
 
-    public static int[] runningSum(int[] registrations) {
+    public static int[] theSmartCampusResourceTracker(int[] registrations) {
         int[] result = new int[registrations.length];
 
         result[0] = registrations[0];
@@ -25,7 +25,7 @@ class Main {
             registrations[i] = sc.nextInt();
         }
 
-        int[] result = runningSum(registrations);
+        int[] result = theSmartCampusResourceTracker(registrations);
 
         for (int i = 0; i < n; i++) {
             System.out.print(result[i] + (i == n - 1 ? "" : " "));
