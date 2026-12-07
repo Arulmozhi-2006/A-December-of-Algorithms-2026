@@ -1,7 +1,7 @@
 import java.util.*;
 
 class Solution {
-   public int[] recoverOrder(int[] order, int[] friends) {
+   public int[] restoreFriendsFinishingOrder(int[] order, int[] friends) {
       HashSet<Integer> hs=new HashSet<>();
       for(int friend : friends) hs.add(friend);
       ArrayList<Integer> list=new ArrayList<>();
@@ -22,7 +22,7 @@ class Main {
       for(int i=0;i<n;i++) order[i]=sc.nextInt();
       for(int i=0;i<m;i++) friends[i]=sc.nextInt();
       Solution obj=new Solution();
-      int[] result=obj.recoverOrder(order, friends);
+      int[] result=obj.restoreFriendsFinishingOrder(order, friends);
       for(int id : result) System.out.print(id + " ");
       sc.close();
     }
