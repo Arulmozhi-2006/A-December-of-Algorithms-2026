@@ -1,7 +1,7 @@
 import java.util.*;
 
 class Solution {
-   public int[] groupAnagrams(String[] strs) {
+   public int[] cipherCrateSorting(String[] strs) {
       HashMap<String, List<String>> hm = new HashMap<>();
       for(int i=0;i<strs.length;i++) {
          char[] arr=strs[i].toCharArray();
@@ -33,7 +33,7 @@ class Main {
         }
 
         Solution sol = new Solution();
-        int[] result = sol.groupAnagrams(strs);
+        int[] result = sol.cipherCrateSorting(strs);
 
         System.out.println(result[0] + " " + result[1]);
 
