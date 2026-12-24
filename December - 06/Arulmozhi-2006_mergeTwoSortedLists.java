@@ -29,7 +29,7 @@ class Solution {
    }
 }
 
-public class Main {
+class Main {
    static ListNode createList(Scanner sc, int n) {
       ListNode dummy=new ListNode(-1), tail=dummy;
       for (int i=0;i<n;i++) {
